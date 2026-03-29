@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Wine glass icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28 L54,58 M44,58 L64,58 M42,28 L42,42 C42,48.627 47.373,54 54,54 C60.627,54 66,48.627 66,42 L66,28 Z"
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFFF"
+        android:fillType="nonZero"/>
+    <path
+        android:pathData="M42,28 L66,28 L66,42 C66,48.627 60.627,54 54,54 C47.373,54 42,48.627 42,42 Z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.3"/>
+    <path
+        android:pathData="M54,54 L54,64"
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFFF"/>
+    <path
+        android:pathData="M46,64 L62,64"
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFFF"/>
+</vector>
